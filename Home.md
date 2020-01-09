@@ -16,3 +16,7 @@ http://jsfiddle.net/onigetoc/v80khg1L/
 
 https://stackoverflow.com/questions/13760805/how-to-take-a-snapshot-of-html5-javascript-based-video-player
 
+## Links for fonts
+
+https://fonts.google.com/?selection.family=Baloo+Bhai|Luckiest+Guy|Sigmar+One&category=Display
+
